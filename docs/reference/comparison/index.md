@@ -2,6 +2,8 @@
 
 # 一覧と描画の比較
 
+[画面で見る：項目一覧と項目描画を並べた完成画面](../../manual/atlas.md#result)
+
 手帳の索引 <code>species</code> と標本欄 <code>specimen</code> を使って比較
 
 [使い方と索引へ](../../index.md)

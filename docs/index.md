@@ -2,6 +2,8 @@
 
 # 使い方と索引
 
+[画面で見る：観察手帳の完成画面と作り方](manual/atlas.md#result)
+
 目的から参照先を選んでください。
 
 - [項目一覧と項目描画はどう使い分ける？](reference/comparison/index.md)

@@ -22,5 +22,7 @@ nav:
 - 導入・編集操作:
   - reference/editor/index.md
   - 操作: reference/editor/controls.md
+- チュートリアル:
+  - manual/atlas.md
 extra:
   plugin_version: 0.1.0 β
