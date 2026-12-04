@@ -1,0 +1,3 @@
+# 相対パスはこの設定ファイルを置いたフォルダが基準です。
+[reference]
+workbook = "../../output/SA_CustomScene_機能リファレンス.xlsx"

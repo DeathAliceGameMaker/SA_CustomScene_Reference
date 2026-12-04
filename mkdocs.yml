@@ -1,0 +1,42 @@
+INHERIT: generated-nav.yml
+site_name: SA_CustomScene 機能リファレンス
+site_url: https://deathalicegamemaker.github.io/SA_CustomScene_Reference/
+repo_url: https://github.com/DeathAliceGameMaker/SA_CustomScene_Reference
+repo_name: SA_CustomScene_Reference
+edit_uri: ""
+theme:
+  name: material
+  custom_dir: overrides
+  language: ja
+  font: false
+  features:
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle: {icon: material/weather-night, name: ダークモードへ}
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle: {icon: material/weather-sunny, name: ライトモードへ}
+plugins:
+  - search:
+      lang: [ja, en]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - toc:
+      permalink: true
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
